@@ -56,16 +56,8 @@ export default function Header() {
     <header ref={headerRef} className={`header ${scrolled ? 'header--scrolled' : ''}`}>
       <div className="header__inner container">
         <Link to="/" className="header__logo">
-          <span className="header__logo-icon">
-            <svg viewBox="0 0 40 36" fill="none">
-              <path d="M20 0L40 36H32L20 14L8 36H0L20 0Z" fill="currentColor"/>
-              <path d="M14 28L20 18L26 28H14Z" fill="var(--gold)" opacity="0.6"/>
-            </svg>
-          </span>
-          <span className="header__logo-text">
-            <strong>AVENTRA</strong>
-            <small>Consultancy & Services</small>
-          </span>
+          <img src="/images/logo-color.png" alt="Aventra Consultancy & Services" className="header__logo-img header__logo-img--color" />
+          <img src="/images/logo-white.png" alt="Aventra Consultancy & Services" className="header__logo-img header__logo-img--white" />
         </Link>
 
         <nav className={`header__nav ${mobileOpen ? 'header__nav--open' : ''}`}>

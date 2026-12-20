@@ -30,14 +30,7 @@ export default function Footer() {
           <div className="footer__grid">
             <div className="footer__brand">
               <Link to="/" className="footer__logo">
-                <svg viewBox="0 0 40 36" fill="none" width="34" height="30">
-                  <path d="M20 0L40 36H32L20 14L8 36H0L20 0Z" fill="currentColor"/>
-                  <path d="M14 28L20 18L26 28H14Z" fill="var(--gold)" opacity="0.7"/>
-                </svg>
-                <span>
-                  <strong>AVENTRA</strong>
-                  <small>Consultancy & Services</small>
-                </span>
+                <img src="/images/logo-white.png" alt="Aventra Consultancy & Services" />
               </Link>
               <p className="footer__desc">Expert visa, recruitment and immigration guidance from Doha.</p>
               <div className="footer__socials">
