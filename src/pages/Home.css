@@ -143,7 +143,7 @@ body.is-home .header .header__cta { background: linear-gradient(135deg, #ecc989,
 .lx-stats__item { display: flex; align-items: center; gap: 14px; padding: 28px 24px; position: relative; }
 .lx-stats__item + .lx-stats__item::before { content: ''; position: absolute; left: 0; top: 26%; bottom: 26%; width: 1px; background: var(--ivory-2); }
 .lx-stats__item > .material-symbols-outlined { font-size: 2.4rem; color: var(--gold); font-variation-settings: 'FILL' 0, 'wght' 200; }
-.lx-stats__item strong { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 100px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; color: var(--navy, var(--em-800)); font-variant-numeric: lining-nums; white-space: nowrap; }
+.lx-stats__item strong { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 50px; font-weight: 600; line-height: 1; letter-spacing: -0.02em; color: var(--navy, var(--em-800)); font-variant-numeric: lining-nums; white-space: nowrap; }
 .lx-stats__item > div { min-width: 0; }
 .lx-stats__item > div > span:not(.material-symbols-outlined) { font-size: 0.82rem; color: var(--muted); letter-spacing: 0.04em; }
 .lx-stats__item strong span { font-size: inherit; color: inherit; letter-spacing: inherit; }
