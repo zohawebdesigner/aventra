@@ -46,7 +46,7 @@ export default function Header() {
       items: immigration.map(v => ({
         to: `/immigration/${v.slug}`,
         flag: v.flag,
-        name: v.name.replace('Portugal ', '').replace(' Visa', '').replace(' Entrepreneur', ' D2').replace(' Digital Nomad', ' D8'),
+        name: v.name.replace('Portugal ', '').replace(' Visa', '').replace(' Entrepreneur', '').replace(' Digital Nomad', ''),
       })),
       footer: { text: 'Compare programs', to: '/immigration' },
     },
