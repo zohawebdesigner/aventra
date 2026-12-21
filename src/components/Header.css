@@ -81,6 +81,17 @@
   position: relative;
 }
 
+/* invisible bridge across the gap between the nav link and the mega menu,
+   so the pointer stays on a hovered element while travelling down to it */
+.header__mega::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -28px;
+  height: 28px;
+}
+
 .header__dropdown.active .header__link svg {
   transform: rotate(180deg);
 }
@@ -256,6 +267,8 @@
     font-size: 1.2rem;
     padding: 14px 0;
   }
+
+  .header__mega::before { display: none; }
 
   .header__mega {
     position: static;
