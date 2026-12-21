@@ -25,7 +25,7 @@
 .footer__hero h2 em { font-style: italic; color: var(--gold); }
 .footer__hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 .footer__btn { display: inline-flex; align-items: center; gap: 12px; padding: 17px 34px; border-radius: 2px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; border: 1px solid transparent; transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
-.footer__btn--gold { background: linear-gradient(135deg, #ecc989, #d2a046 55%, #a97a2c); color: #04142b; box-shadow: 0 10px 30px -10px rgba(210, 160, 70, 0.7); }
+.footer__btn--gold { background: linear-gradient(135deg, #d2a046, #a97a2c); color: #04142b; box-shadow: 0 10px 30px -10px rgba(210, 160, 70, 0.7); }
 .footer__btn--gold:hover { transform: translateY(-3px); }
 .footer__btn--ghost { color: #fff; border-color: rgba(255, 255, 255, 0.35); background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(8px); }
 .footer__btn--ghost:hover { background: #fff; color: #0a2548; }
